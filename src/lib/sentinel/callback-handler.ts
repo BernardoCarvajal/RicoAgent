@@ -208,7 +208,7 @@ export async function handleTelegramCommand(
   if (command === "/start" || command === "/help") {
     const replyText = [
       `🤖 *Welcome to Rico Sentinel Bot!* (Chat: ${chatId || "direct"})`,
-      `Your 24/7 autonomous financial watchdog for the PayPal AI Hackathon.`,
+      `Your 24/7 autonomous financial watchdog for Rico.`,
       ``,
       `*Available Commands:*`,
       `• \`/status\` - View active spending rules & subscription health`,

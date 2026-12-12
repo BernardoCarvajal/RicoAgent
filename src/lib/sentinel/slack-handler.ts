@@ -1,6 +1,6 @@
 /**
  * Slack Enterprise Block Kit Action & Slash Command Callback Handler
- * Rico 24/7 Price Sentinel - PayPal AI Hackathon 2026
+ * Rico 24/7 Price Sentinel
  */
 
 import { handleRemoteAction } from "./callback-handler";

@@ -1,6 +1,6 @@
 /**
  * Modular SKILL.md Types & Interfaces
- * Rico Agentic Commerce - PayPal AI Hackathon 2026
+ * Rico Agentic Commerce Platform
  */
 
 export type SkillCategory =

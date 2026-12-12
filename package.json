@@ -1,6 +1,7 @@
 {
   "name": "rico",
   "version": "0.1.0",
+  "description": "Enterprise autonomous financial operations (FinOps) and agentic commerce platform with multi-model AI reasoning, split-screen workspace, semantic browser automation, dual-rail PayPal execution, and database-enforced financial guardrails.",
   "private": true,
   "scripts": {
     "dev": "next dev",

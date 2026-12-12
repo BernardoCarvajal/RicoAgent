@@ -354,7 +354,7 @@ export const STARTUP_CREDITS_CATALOG: CreditProgram[] = [
       requiresWebsite: true,
     },
     overview:
-      "Special hackathon and startup tier: zero merchant transaction fees for autonomous AI agent mandates and verified sandbox checkouts.",
+      "Special startup and developer tier: zero merchant transaction fees for autonomous AI agent mandates and verified sandbox checkouts.",
     sampleQuestions: [
       {
         id: "agentic_flow",

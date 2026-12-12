@@ -541,7 +541,7 @@ export class BatchQueueEngine extends EventEmitter {
   }
 
   /**
-   * Register default resilient handlers for core hackathon operations
+   * Register default resilient handlers for core financial operations
    */
   private registerDefaultHandlers(): void {
     // 1. PRICE_SCRAPE Handler

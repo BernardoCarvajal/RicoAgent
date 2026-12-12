@@ -1,6 +1,6 @@
 /**
  * Modular SKILL.md Framework
- * Rico Agentic Commerce - PayPal AI Hackathon 2026
+ * Rico Agentic Commerce Platform
  */
 
 export * from "./types";

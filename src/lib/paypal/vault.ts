@@ -1,6 +1,6 @@
 /**
  * Rico Zero-Knowledge PCI Vault & Dual-Rail Smart Routing Engine
- * PayPal AI Hackathon 2026
+ * Rico Enterprise FinOps & Agentic Commerce
  * 
  * Implements:
  * 1. Dual-Rail Architecture: PayPal Primary Wallet + Vaulted Visa/Mastercard Cards

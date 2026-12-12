@@ -1,6 +1,7 @@
 {
   "name": "rico-website",
   "version": "0.1.0",
+  "description": "Public marketing, workflows, pricing, roadmap, and documentation website for Rico.",
   "private": true,
   "scripts": {
     "dev": "next dev -p 3001",

@@ -6,7 +6,7 @@ Because **Rico** enforces financial guardrails, payment reservations, and authen
 
 **Please DO NOT report security vulnerabilities through public GitHub Issues.**
 
-Instead, please report vulnerabilities privately via **[GitHub Private Vulnerability Reporting](https://github.com/abrarnasirjaffari/Rico/security/advisories/new)**.
+Instead, please report vulnerabilities privately via **[GitHub Private Vulnerability Reporting](https://github.com/abrarnasirjaffari/RicoAgent/security/advisories/new)**.
 
 ### Scope of High-Priority Security Reports
 - Bypassing Two-Step `confirmToken` HMAC verification (`/api/payments/quote` & `/api/payments/execute`)

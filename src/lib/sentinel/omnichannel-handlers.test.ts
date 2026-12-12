@@ -1,6 +1,6 @@
 /**
  * Test Suite for WhatsApp Cloud & Slack Action Callback Handlers
- * Rico 24/7 Price Sentinel - PayPal AI Hackathon 2026
+ * Rico 24/7 Price Sentinel
  */
 
 import { whatsAppCloudHandler } from "./whatsapp-handler";

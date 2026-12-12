@@ -1,6 +1,6 @@
 /**
  * Test Suite for Telegram Two-Way Interactive Webhook
- * Rico Agentic Commerce - PayPal AI Hackathon 2026
+ * Rico Agentic Commerce Platform
  */
 
 import { handleTelegramCommand, handleRemoteAction } from "./callback-handler";
