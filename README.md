@@ -8,6 +8,7 @@
 
 **Rico** is an open-source, enterprise-grade autonomous financial operations (FinOps) and agentic commerce platform. It unifies **multi-model AI reasoning** (Google Gemini & DeepSeek), a **split-screen financial workspace** (`RICO-Dashboard`, `RICO-DOC`, `RICO-Excel`, `RICO-Browser`), **self-contained adaptive generative UI** (`RicoUI`), **real headless Chromium browser automation** (Playwright CDP), **cryptographically confirmed dual-rail payment execution** (PayPal Orders v2, Vault v3 & Universal MCP), and **database-enforced financial guardrails** (SQLite & PostgreSQL).
 
+🌐 **Website:** [ricoagent.tech](https://ricoagent.tech)  
 🔗 **Architecture Board:** [Miro System Architecture](https://miro.com/app/board/uXjVETEzN_g=/)  
 🐙 **Repository:** [github.com/abrarnasirjaffari/RicoAgent](https://github.com/abrarnasirjaffari/RicoAgent)
 
