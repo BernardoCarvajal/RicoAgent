@@ -101,6 +101,7 @@ const suites = [
   { name: "MCP Server Registry & Endpoint Health", file: "src/lib/mcp/registry.test.ts" },
   { name: "Modular SKILL.md Parser & Runtime Injector", file: "src/lib/skills/test.ts" },
   { name: "RicoUI Generative UI & Live Dashboards Engine", file: "src/lib/ricoui/test.ts" },
+  { name: "Fiat currency formatting", file: "src/lib/format-fiat-currencies.test.ts" },
   { name: "RICO-Browser Semantic Engine (@eN, Pool & Guards)", file: "src/lib/browser/semantic-v2.test.ts" },
 ];
 
